@@ -7,6 +7,8 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import ClientMarquee from "@/components/ClientMarquee";
 import ContactCTA from "@/components/ContactCTA";
 
+// This is a repo with portfolio website
+
 export default function Home() {
   return (
     <div className="flex flex-col gap-8">
