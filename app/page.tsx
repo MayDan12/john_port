@@ -7,7 +7,7 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import ClientMarquee from "@/components/ClientMarquee";
 import ContactCTA from "@/components/ContactCTA";
 
-// This is a repo with portfolio website
+// This is the main page component for the home route of the application. It imports various sections of the homepage and renders them in a vertical layout with spacing between each section. The sections include a hero section, client marquee, about section, featured work, services, process, testimonials, and a contact call-to-action. Each section is likely a separate React component that encapsulates its own content and styling.
 
 export default function Home() {
   return (
